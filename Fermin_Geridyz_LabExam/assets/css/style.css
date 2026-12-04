@@ -1,0 +1,43 @@
+:root{
+  --plum:#7b3d9c; --magenta:#9a1566; --gold:#d9b13b; --gold-deep:#a9812a;
+  --white:#fff; --err:#ffd0dc; --ok:#d7f5d0;
+}
+*{box-sizing:border-box;margin:0}
+body{font-family:'Poppins',sans-serif;color:var(--white);min-height:100vh;background:#1c1c1c;padding:16px}
+.stage{min-height:calc(100vh - 32px);border-radius:14px;display:grid;place-items:center;padding:32px 16px;
+  background:linear-gradient(90deg,var(--plum),var(--magenta))}
+.panel{width:min(980px,100%);border:2px solid var(--white);border-radius:28px;padding:48px 40px;
+  display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center}
+.brand{display:grid;place-items:center}
+.logo-img{max-width:100%;width:340px}
+.logo-text{font-family:'Marcellus',serif;font-size:clamp(48px,7vw,84px);
+  background:linear-gradient(180deg,#f3d77a,var(--gold-deep));-webkit-background-clip:text;background-clip:text;color:transparent}
+.form-side{max-width:340px;width:100%;justify-self:center}
+h1{font-weight:400;font-size:30px;letter-spacing:.5px;text-align:center}
+.sub{text-align:center;font-size:14px;margin-bottom:22px}
+label{display:block;font-size:14px;margin:12px 0 4px}
+input[type=text],input[type=email],input[type=password]{
+  width:100%;height:36px;padding:0 12px;border:1.5px solid var(--gold);border-radius:6px;
+  background:#fff;color:var(--plum);font:inherit;font-size:12px}
+input:focus-visible,.btn:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+input.invalid{border-color:#ff5c8a;box-shadow:0 0 0 2px rgba(255,92,138,.35)}
+.msg{display:block;min-height:16px;font-size:11px;color:var(--err);margin-top:3px}
+.pw{position:relative}
+.eye{position:absolute;right:8px;top:6px;border:0;background:none;cursor:pointer;color:var(--gold-deep);font-size:15px}
+.row{display:flex;justify-content:space-between;align-items:center;font-size:11px;margin:4px 0 14px}
+.row label{margin:0;font-size:11px}.check input{margin-right:4px}
+.link{color:var(--white)}
+.btn{display:block;width:100%;height:40px;border:1.5px solid var(--gold);border-radius:6px;cursor:pointer;
+  background:linear-gradient(90deg,var(--plum),var(--magenta));color:#fff;font:500 14px 'Poppins',sans-serif;
+  text-align:center;text-decoration:none;line-height:37px;margin-top:10px}
+.btn:hover{background:linear-gradient(90deg,#8d4bb0,#b21c7a)}
+.alt{text-align:center;font-size:11px;margin-top:14px}
+.alt a{color:#fff}
+.foot{text-align:center;font-size:12px;font-weight:500;margin-top:36px}
+.alert{padding:10px 12px;border-radius:6px;font-size:12px;margin-bottom:10px;color:#1d1d1d}
+.alert.error{background:var(--err)}.alert.success{background:var(--ok)}
+@media(max-width:760px){
+  .panel{grid-template-columns:1fr;padding:32px 20px}
+  .logo-img{width:220px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
